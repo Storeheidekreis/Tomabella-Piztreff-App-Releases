@@ -1,7 +1,7 @@
 {
-  "version": "1.0.8",
-  "buildNumber": 9,
-  "apkUrl": "https://github.com/Storeheidekreis/Heidekreis-Testzwei-App-Releases/releases/latest/download/app-zwei-release.apk",
+  "version": "1.0.0",
+  "buildNumber": 1,
+  "apkUrl": "https://github.com/Storeheidekreis/Tomabella-Piztreff-App-Releases/releases/latest/download/app-piztreff-release.apk",
   "mandatory": false,
-  "notes": "Eigenes Logo beim Start und in der Kopfzeile, runder Bestell-Button und keine Demo-Hinweise mehr."
+  "notes": "Neuaufbau 1.0.0"
 }
