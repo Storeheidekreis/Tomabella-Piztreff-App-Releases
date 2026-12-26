@@ -1,7 +1,7 @@
 {
-  "version": "1.0.7",
-  "buildNumber": 8,
+  "version": "1.0.8",
+  "buildNumber": 9,
   "apkUrl": "https://github.com/Storeheidekreis/Heidekreis-Testzwei-App-Releases/releases/latest/download/app-zwei-release.apk",
   "mandatory": false,
-  "notes": "Update läuft jetzt schneller: Die App lädt die Datei nur einmal und erklärt die Android-Erlaubnis."
+  "notes": "Eigenes Logo beim Start und in der Kopfzeile, runder Bestell-Button und keine Demo-Hinweise mehr."
 }
