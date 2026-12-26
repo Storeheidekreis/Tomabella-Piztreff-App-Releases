@@ -1,7 +1,7 @@
 {
-  "version": "1.0.5",
-  "buildNumber": 6,
+  "version": "1.0.6",
+  "buildNumber": 7,
   "apkUrl": "https://github.com/Storeheidekreis/Heidekreis-Testzwei-App-Releases/releases/latest/download/app-zwei-release.apk",
   "mandatory": false,
-  "notes": "Erste Version der App für Pizza & Döner Haus."
+  "notes": "Neue App-Icons für Pizza & Döner Haus."
 }
