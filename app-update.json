@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
-  "buildNumber": 2,
+  "version": "1.0.2",
+  "buildNumber": 3,
   "apkUrl": "https://github.com/Storeheidekreis/Tomabella-Piztreff-App-Releases/releases/latest/download/app-piztreff-release.apk",
   "mandatory": false,
-  "notes": "Markenfarben, Gutschein- und QR-Fix"
+  "notes": "Telefonnummer-Fix, leere Produkte werden ignoriert"
 }
